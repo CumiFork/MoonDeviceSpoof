@@ -43,6 +43,7 @@ object PresetManager {
         "sv" to CountryPreset("sv", "El Salvador (+503)", "Tigo SV", "70603", "sv", "America/El_Salvador", "es-SV"),
         "sr" to CountryPreset("sr", "Suriname (+597)", "Telesur", "74602", "sr", "America/Paramaribo", "nl-SR"),
         "la" to CountryPreset("la", "Laos (+856)", "Unitel", "45701", "la", "Asia/Vientiane", "en-US"),
+        "tw" to CountryPreset("tw", "Taiwan (+886)", "Chunghwa Telecom", "46692", "tw", "Asia/Taipei", "zh-TW"),
         "id" to CountryPreset("id", "Indonesia (+62)", "Telkomsel", "51010", "id", "Asia/Jakarta", "id-ID")
     )
 
